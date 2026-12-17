@@ -30,7 +30,7 @@
 
 *One entry per conversation. Use the notes template from the Discovery Guide.*
 
-### Conversation #1 · [date] · [in person / phone] · with [role]
+### Conversation #1 · [12/6th] · [in person] · with [role]
 - **Their goals:**
 - **How the work happens today:**
 - **Pain points** (how often · what it costs):
@@ -38,7 +38,7 @@
 - **What they've tried / wish existed:**
 - **Best quote:** "..."
 
-### Conversation #2 · [12/6/2026] · …
+### Conversation #2 · [12/12/2026] · …
 
 ---
 
@@ -74,7 +74,7 @@ flowchart TD
 | | | | |
 | | | | |
 
-**Solution type:** [use an existing tool better / automation / custom app / a mix]. *Why does this fit your partner?*
+**Solution type:** [a mix]. *Why does this fit your partner?*
 
 ---
 
@@ -82,7 +82,7 @@ flowchart TD
 
 | Feature (what it does) | Benefit for the partner | MVP or Later? |
 |---|---|---|
-| | | |
+|List |Keeping Track Of Her Items|MVP |
 | | | |
 | | | |
 
