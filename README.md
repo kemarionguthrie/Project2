@@ -29,7 +29,7 @@
 ## 2. Discovery Log
 
 *One entry per conversation. Use the notes template from the Discovery Guide.*
-
+ 
 ### Conversation #1 · [12/6th] · [in person] · with [role]
 - **Their goals:**
 - **How the work happens today:**
@@ -40,7 +40,7 @@
 
 ### Conversation #2 · [12/12/2026] · …
 
----
+--- I talked with my partner about how the code was going. She was interested in how the code works and how the program would display. I explained and showed her the rough edges of the code and how this will keep track of her cleaning products much easier. 
 
 ## 3. Workflow Map (today)
 
@@ -61,7 +61,7 @@ flowchart TD
 > **This happens because** she tends to spend more or less on products to keep up her stock.
 > **Right now they** tried to keep up receipts and have her employees help, **but** it tends to fall back onto her the majority of the time.
 
-**They'll know this is solved when:** [something your partner could observe changing]
+**They'll know this is solved when:** They can see how much they have been truly spending and can adjust the number of items she should need and be able to use without any loss.
 
 *Check: written about your partner, not you. Facts come from your discovery notes. No solution words (app, website, platform, dashboard, AI, automate…).*
 
@@ -74,7 +74,7 @@ flowchart TD
 | | | | |
 | | | | |
 
-**Solution type:** [a mix]. *Why does this fit your partner?*
+**Solution type:** [a mix]. I made code where lists were helpful to keep track of tasks. By using that prior idea, creating a website for my partner would work since our issues are similar. 
 
 ---
 
@@ -100,8 +100,8 @@ flowchart TD
 ## 7. Tech Stack & Architecture
 
 ### Surface
-- **Surface:** [Web / Mobile / Desktop / CLI / Chat / Automation (+ simple interface)]
-- **Why:** *Where and how will your partner (or their customers) use it?*
+- **Surface:** [Web]
+- **Why:** My partner will be able to utilize this website with ease. It's meant to be simple yet efficient for her to access without trouble. 
 
 ### Stack
 | Piece | Choice | Why |
@@ -127,7 +127,7 @@ flowchart LR
 
 *One page, written in **plain language**: no tech jargon. You should be able to hand this to your partner.*
 
-**The problem we heard:** [1–2 sentences, in their words]
+**The problem we heard:** The problem is money and storage managment.
 
 **What we're building:** I'm building a small program to keep track of the products she's buying. This will be providing the name, quantity amount, and the price to give a rough estimate of how much she'll be spending in total. 
 
@@ -154,9 +154,9 @@ flowchart LR
 - "That's quite amazing! You made it so I can even add the prices of products and the quantity as well?"
 - "Thank you so much. I'm surprised you haven't gotten a job in the field yet."
 
-**What worked:**
-**What didn't / was confusing:**
-**What they'd want next:**
+**What worked:** The list worked perfectly and was able to be accessed with ease for my partner.
+**What didn't / was confusing:** Setting up a separate list where discounts or tax play a part in pricing.
+**What they'd want next:** She wanted the program to be more colorful but also help keep track of her other expenses like gas. 
 
 ---
 
